@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Salidas temporales
+*.tmp
+*.bak
+~$*
+
+# Material de trabajo NO publicable
+# (fichas internas, expedientes, documentacion de proyecto)
+privado/
+*_INTERNO.*

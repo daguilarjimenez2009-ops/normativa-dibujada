@@ -1,0 +1,13 @@
+# generar.py lo escribe la skill en cada articulo: no es codigo escrito a mano.
+# Marcarlo como generado evita que GitHub clasifique el repositorio como
+# "Python 100%" cuando lo que aqui manda es la documentacion y los esquemas.
+articulos/**/generar.py linguist-generated=true
+
+# Los esquemas SVG son contenido del proyecto, no assets sueltos
+*.svg linguist-detectable=true
+*.svg linguist-documentation=false
+
+# Finales de linea coherentes entre Windows, macOS y Linux
+* text=auto eol=lf
+*.png binary
+*.svg text eol=lf

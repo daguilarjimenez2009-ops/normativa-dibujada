@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="928" viewBox="0 0 1020 928" font-family="Helvetica, Arial, sans-serif">
+<!-- Art. 3.2.4 apdo. 4, Ordenanzas de Berrocales. Vista en PLANTA. -->
+<!-- Escala paneles A y B: 1 m = 8,0 px | panel C: 1 m = 13,5 px -->
+<rect x="0" y="0" width="1020" height="928" fill="#ffffff"/>
+<text x="30" y="42" font-size="21" fill="#1a1a1a" font-weight="bold">Art. 3.2.4 apdo. 4 &#183; Fachadas sobre la alineaci&#243;n oficial &#183; PLANTA</text>
+<text x="30" y="65" font-size="12.5" fill="#555">Fachadas exteriores sobre y a lo largo de la alineaci&#243;n oficial, en toda su altura, en un m&#237;nimo del 30% de la longitud de cada lindero o frente.</text>
+<g id="panel-A">
+<text x="30" y="100" font-size="15" fill="#1a1a1a" font-weight="bold">A &#183; CASO GENERAL &#183; el 30% se cumple frente a frente</text>
+<text x="30" y="120" font-size="12.5" fill="#333">fachada sobre la alineaci&#243;n &#8805; 0,30 &#183; L en cada frente &#183; el chafl&#225;n no computa en L</text>
+<rect x="62.0" y="360.0" width="400.0" height="56.0" fill="#dedbd2"/>
+<rect x="430.0" y="200.0" width="32.0" height="160.0" fill="#dedbd2"/>
+<polyline points="70.0,360.0 70.0,200.0 430.0,200.0" fill="none" stroke="#b03030" stroke-width="1.2" stroke-dasharray="7,5"/>
+<text x="78.0" y="192.0" font-size="10.5" fill="#b03030">l&#237;mite del &#225;rea de movimiento (lindero)</text>
+<polygon points="70.0,360.0 110.0,360.0 110.0,328.0 310.0,328.0 310.0,360.0 366.0,360.0 430.0,296.0 430.0,200.0 70.0,200.0" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="182.0" y="256.0" font-size="13" fill="#8a8a80" text-anchor="middle" font-weight="bold">EDIFICIO</text>
+<line x1="70.0" y1="360.0" x2="390.0" y2="360.0" stroke="#b03030" stroke-width="2.4"/>
+<line x1="390.0" y1="360.0" x2="430.0" y2="320.0" stroke="#b03030" stroke-width="2.4"/>
+<line x1="430.0" y1="320.0" x2="430.0" y2="200.0" stroke="#b03030" stroke-width="2.4"/>
+<line x1="70.0" y1="360.0" x2="110.0" y2="360.0" stroke="#2c7a3f" stroke-width="5"/>
+<line x1="310.0" y1="360.0" x2="366.0" y2="360.0" stroke="#2c7a3f" stroke-width="5"/>
+<line x1="430.0" y1="296.0" x2="430.0" y2="200.0" stroke="#2c7a3f" stroke-width="5"/>
+<line x1="430.0" y1="360.0" x2="366.0" y2="296.0" stroke="#b03030" stroke-width="0.9" stroke-dasharray="9,3,2,3"/>
+<text x="361.2" y="292.8" font-size="10" fill="#b03030" text-anchor="end">bisectriz</text>
+<line x1="70.0" y1="382.0" x2="110.0" y2="382.0" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 70.0 382.0 l 8 -4 l 0 8 z" fill="#1a6ba8"/>
+<path d="M 110.0 382.0 l -8 -4 l 0 8 z" fill="#1a6ba8"/>
+<line x1="70.0" y1="360.0" x2="70.0" y2="388.0" stroke="#1a6ba8" stroke-width="0.8"/>
+<line x1="110.0" y1="360.0" x2="110.0" y2="388.0" stroke="#1a6ba8" stroke-width="0.8"/>
+<text x="90.0" y="375.0" font-size="12" fill="#1a6ba8" text-anchor="middle" font-weight="bold">a = 5,00</text>
+<line x1="310.0" y1="382.0" x2="366.0" y2="382.0" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 310.0 382.0 l 8 -4 l 0 8 z" fill="#1a6ba8"/>
+<path d="M 366.0 382.0 l -8 -4 l 0 8 z" fill="#1a6ba8"/>
+<line x1="310.0" y1="360.0" x2="310.0" y2="388.0" stroke="#1a6ba8" stroke-width="0.8"/>
+<line x1="366.0" y1="360.0" x2="366.0" y2="388.0" stroke="#1a6ba8" stroke-width="0.8"/>
+<text x="338.0" y="375.0" font-size="12" fill="#1a6ba8" text-anchor="middle" font-weight="bold">b = 7,00</text>
+<line x1="70.0" y1="404.0" x2="390.0" y2="404.0" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 70.0 404.0 l 8 -4 l 0 8 z" fill="#1a6ba8"/>
+<path d="M 390.0 404.0 l -8 -4 l 0 8 z" fill="#1a6ba8"/>
+<line x1="70.0" y1="388.0" x2="70.0" y2="410.0" stroke="#1a6ba8" stroke-width="0.8"/>
+<line x1="390.0" y1="388.0" x2="390.0" y2="410.0" stroke="#1a6ba8" stroke-width="0.8"/>
+<text x="230.0" y="397.0" font-size="13" fill="#1a6ba8" text-anchor="middle" font-weight="bold">L = 40,00 m</text>
+<text x="70.0" y="422.0" font-size="10.5" fill="#b03030">L es hip&#243;tesis de dibujo: el art&#237;culo no la fija &#8594; PENDIENTE del plano de ordenaci&#243;n</text>
+<line x1="455.6" y1="200.0" x2="455.6" y2="320.0" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 455.6 200.0 l -4 8 l 8 0 z" fill="#1a6ba8"/>
+<path d="M 455.6 320.0 l -4 -8 l 8 0 z" fill="#1a6ba8"/>
+<text x="447.6" y="260.0" font-size="11.5" fill="#1a6ba8" text-anchor="middle" font-weight="bold" transform="rotate(-90 447.6 260.0)">L2 = 15,00</text>
+<line x1="70.0" y1="360.0" x2="118.8" y2="340.8" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="70.0" cy="360.0" r="3.5" fill="#b03030"/>
+<text x="118.0" y="341.0" font-size="10.5" fill="#b03030">inicio del frente 1 (lindero)</text>
+<line x1="390.0" y1="360.0" x2="306.8" y2="352.8" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="390.0" cy="360.0" r="3.5" fill="#b03030"/>
+<text x="308.0" y="355.0" font-size="10.5" fill="#b03030" text-anchor="end">fin del frente 1 = arranque del chafl&#225;n</text>
+<circle cx="430.0" cy="320.0" r="3.5" fill="#b03030"/>
+<text x="439.0" y="335.0" font-size="10.5" fill="#b03030">inicio del frente 2</text>
+<text x="30" y="438" font-size="11" fill="#b03030">ALINEACI&#211;N OFICIAL (l&#237;nea de calle) = frente del &#225;rea de movimiento</text>
+<text x="30" y="456" font-size="11" fill="#b03030">el chafl&#225;n no computa en L y puede retraerse con forma sim&#233;trica respecto a la bisectriz</text>
+<text x="30" y="474" font-size="12.5" fill="#2c7a3f">frente 1: a + b = 12,00 m = 0,30 &#183; L (40,00) &#183; CUMPLE en el l&#237;mite</text>
+<text x="30" y="492" font-size="12.5" fill="#2c7a3f">frente 2: 12,00 m &#8805; 0,30 &#183; L2 = 4,50 m &#183; CUMPLE (0,80 &#183; L2)</text>
+</g>
+<g id="panel-B">
+<text x="540" y="100" font-size="15" fill="#1a1a1a" font-weight="bold">B &#183; MANZANA COMPLETA &#183; CASO 1 (apdo. a)</text>
+<text x="540" y="120" font-size="12.5" fill="#333">una fachada entera, sin cota, hasta el fondo del &#225;rea</text>
+<rect x="576.0" y="176.0" width="368.0" height="208.0" fill="#dedbd2"/>
+<rect x="600.0" y="200.0" width="320.0" height="160.0" fill="#ffffff"/>
+<text x="587.2" y="280.0" font-size="10.5" fill="#8a8a80" text-anchor="middle" transform="rotate(-90 587.2 280.0)">V&#205;A P&#218;BLICA</text>
+<polygon points="600.0,312.0 920.0,312.0 920.0,200.0 600.0,200.0" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="760.0" y="248.0" font-size="13" fill="#8a8a80" text-anchor="middle" font-weight="bold">EDIFICIO</text>
+<polygon points="600.0,360.0 920.0,360.0 920.0,200.0 600.0,200.0" fill="none" stroke="#b03030" stroke-width="2.4"/>
+<text x="760.0" y="394.0" font-size="10.5" fill="#b03030" text-anchor="middle">ALINEACI&#211;N OFICIAL</text>
+<polygon points="604.8,355.2 915.2,355.2 915.2,204.8 604.8,204.8" fill="none" stroke="#d9b44a" stroke-width="2.6" stroke-dasharray="8,4"/>
+<text x="760.0" y="191.0" font-size="10" fill="#8a6d10" text-anchor="middle">L&#205;MITE DEL &#193;REA DE MOVIMIENTO &#183; el edificio nunca lo rebasa</text>
+<line x1="600.0" y1="312.0" x2="600.0" y2="200.0" stroke="#2c7a3f" stroke-width="5"/>
+<line x1="920.0" y1="312.0" x2="920.0" y2="200.0" stroke="#2c7a3f" stroke-width="5"/>
+<line x1="600.0" y1="200.0" x2="920.0" y2="200.0" stroke="#2c7a3f" stroke-width="5"/>
+<line x1="664.0" y1="312.0" x2="664.0" y2="360.0" stroke="#b03030" stroke-width="1.2"/>
+<path d="M 664.0 312.0 l -4 8 l 8 0 z" fill="#b03030"/>
+<path d="M 664.0 360.0 l -4 -8 l 8 0 z" fill="#b03030"/>
+<text x="656.0" y="336.0" font-size="10.5" fill="#b03030" text-anchor="middle" transform="rotate(-90 656.0 336.0)">desplazamiento</text>
+<text x="672.0" y="334.4" font-size="10" fill="#b03030">cota no fijada por el art&#237;culo</text>
+<circle cx="856.0" cy="360.0" r="3.5" fill="#b03030"/>
+<text x="848.0" y="352.0" font-size="10.5" fill="#b03030" text-anchor="end">alineaci&#243;n oficial (frente sur)</text>
+<circle cx="856.0" cy="312.0" r="3.5" fill="#b03030"/>
+<text x="848.0" y="304.0" font-size="10.5" fill="#b03030" text-anchor="end">cara exterior de la fachada desplazada</text>
+<text x="540" y="456" font-size="11" fill="#b03030">el 30% no rige en el frente desplazado; el l&#237;mite es el fondo del &#225;rea de movimiento</text>
+<text x="540" y="474" font-size="12.5" fill="#2c7a3f">frente sur: 0,00 m sobre la alineaci&#243;n &#183; CUMPLE por la excepci&#243;n a)</text>
+<text x="540" y="492" font-size="12.5" fill="#2c7a3f">resto de frentes: fachada sobre la alineaci&#243;n en toda su longitud &#183; CUMPLE</text>
+</g>
+<g id="panel-C">
+<line x1="30" y1="516" x2="990" y2="516" stroke="#d0d0cc" stroke-width="1"/>
+<text x="30" y="540" font-size="15" fill="#1a1a1a" font-weight="bold">C &#183; MANZANA COMPLETA &#183; CASO 2 (apdo. b) &#183; RETRANQUEO DESDE LA PLANTA PRIMERA</text>
+<text x="30" y="560" font-size="12.5" fill="#333">con soportal en planta baja seg&#250;n el art. 6.10.7: ancho interior libre &#8805; 300 cm y altura &#8805; la de la planta baja</text>
+<text x="90" y="582" font-size="12.5" fill="#1a1a1a" font-weight="bold">PLANTA BAJA</text>
+<rect x="76.5" y="718.0" width="310.5" height="32" fill="#dedbd2"/>
+<text x="225.0" y="740.0" font-size="10.5" fill="#8a8a80" text-anchor="middle">V&#205;A P&#218;BLICA</text>
+<rect x="90.0" y="672.1" width="270.0" height="40.5" fill="#f7edd0"/>
+<text x="225.0" y="697.08" font-size="12.5" fill="#8a6d10" text-anchor="middle" font-weight="bold">SOPORTAL</text>
+<rect x="90.0" y="596.5" width="270.0" height="75.6" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="90.0" y="665.35" width="270.0" height="6.75" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="225.0" y="637.0" font-size="12" fill="#8a8a80" text-anchor="middle">PLANTA BAJA CERRADA</text>
+<line x1="90.0" y1="596.5" x2="360.0" y2="596.5" stroke="#d9b44a" stroke-width="2.8" stroke-dasharray="8,4"/>
+<text x="225.0" y="609.5" font-size="10" fill="#8a6d10" text-anchor="middle">L&#205;MITE DEL &#193;REA DE MOVIMIENTO</text>
+<rect x="114.3" y="712.6" width="5.4" height="5.4" fill="#d9b44a" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="168.3" y="712.6" width="5.4" height="5.4" fill="#d9b44a" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="222.3" y="712.6" width="5.4" height="5.4" fill="#d9b44a" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="276.3" y="712.6" width="5.4" height="5.4" fill="#d9b44a" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="330.3" y="712.6" width="5.4" height="5.4" fill="#d9b44a" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="76.5" y1="718.0" x2="387.0" y2="718.0" stroke="#b03030" stroke-width="2.4"/>
+<text x="76.5" y="731.0" font-size="10.5" fill="#b03030">ALINEACI&#211;N OFICIAL</text>
+<line x1="376.2" y1="712.6" x2="376.2" y2="672.1" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 376.2 712.6 l -4 8 l 8 0 z" fill="#1a6ba8"/>
+<path d="M 376.2 672.1 l -4 -8 l 8 0 z" fill="#1a6ba8"/>
+<text x="368.2" y="692.35" font-size="13" fill="#1a6ba8" text-anchor="middle" font-weight="bold" transform="rotate(-90 368.2 692.35)">3,00 m</text>
+<circle cx="376.2" cy="712.6" r="3.5" fill="#b03030"/>
+<text x="386.2" y="718.6" font-size="10.5" fill="#b03030">cara interior del pilar del soportal</text>
+<circle cx="376.2" cy="672.1" r="3.5" fill="#b03030"/>
+<text x="386.2" y="667.1" font-size="10.5" fill="#b03030">cara exterior del paramento de</text>
+<text x="386.2" y="681.1" font-size="10.5" fill="#b03030">fachada de planta baja</text>
+<text x="620" y="586" font-size="12.5" fill="#1a1a1a" font-weight="bold">SECCI&#211;N AUXILIAR (solo para el apdo. b)</text>
+<line x1="713.0" y1="736.0" x2="915.5" y2="736.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="723.0" y1="736.0" x2="713.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="747.0" y1="736.0" x2="737.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="771.0" y1="736.0" x2="761.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="795.0" y1="736.0" x2="785.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="819.0" y1="736.0" x2="809.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="843.0" y1="736.0" x2="833.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="867.0" y1="736.0" x2="857.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="891.0" y1="736.0" x2="881.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<line x1="915.0" y1="736.0" x2="905.0" y2="746.0" stroke="#999" stroke-width="1"/>
+<rect x="740.0" y="686.15" width="162.0" height="8.0" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="785.9" y="605.15" width="116.1" height="81.0" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="785.9" y="645.65" width="116.1" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="843.95" y="637.15" font-size="11.5" fill="#8a8a80" text-anchor="middle">plantas 1&#170; y superiores</text>
+<rect x="740.0" y="686.15" width="5.4" height="49.85" fill="#d9b44a" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="785.9" y="686.15" width="6.75" height="49.85" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="1"/>
+<text x="765.65" y="696.0" font-size="9.5" fill="#8a6d10" text-anchor="middle" font-weight="bold">SOPORTAL</text>
+<line x1="740.0" y1="750.0" x2="740.0" y2="646.15" stroke="#b03030" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="734.0" y="642.15" font-size="10.5" fill="#b03030" text-anchor="end">alineaci&#243;n oficial</text>
+<line x1="745.4" y1="724.0" x2="785.9" y2="724.0" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 745.4 724.0 l 8 -4 l 0 8 z" fill="#1a6ba8"/>
+<path d="M 785.9 724.0 l -8 -4 l 0 8 z" fill="#1a6ba8"/>
+<text x="765.65" y="717.0" font-size="12.5" fill="#1a6ba8" text-anchor="middle" font-weight="bold">3,00 m</text>
+<line x1="725.15" y1="736.0" x2="725.15" y2="686.15" stroke="#1a6ba8" stroke-width="1.2"/>
+<path d="M 725.15 736.0 l -4 8 l 8 0 z" fill="#1a6ba8"/>
+<path d="M 725.15 686.15 l -4 -8 l 8 0 z" fill="#1a6ba8"/>
+<text x="717.15" y="711.08" font-size="12" fill="#1a6ba8" text-anchor="middle" font-weight="bold" transform="rotate(-90 717.15 711.08)">3,10 m</text>
+<text x="30" y="768" font-size="12.5" fill="#2c7a3f">ancho interior libre = 3,00 m &#8805; 3,00 m (300 cm, art. 6.10.7) &#183; CUMPLE en el l&#237;mite</text>
+<text x="30" y="786" font-size="12.5" fill="#2c7a3f">el soportal ocupa la alineaci&#243;n en planta baja; el cerramiento queda 3,00 m por detr&#225;s</text>
+<text x="620" y="768" font-size="11" fill="#2c7a3f">h &#8805; 3,10 m = altura libre de planta baja (art. 3.2.10.a) &#183; CUMPLE en el l&#237;mite</text>
+<text x="620" y="786" font-size="11" fill="#b03030">retranqueo de plantas 1&#170;+ no acotado por el art&#237;culo</text>
+</g>
+<line x1="30" y1="808" x2="990" y2="808" stroke="#d0d0cc" stroke-width="1"/>
+<text x="30" y="828" font-size="12" fill="#b03030" font-weight="bold">REQUIERE CRITERIO T&#201;CNICO</text>
+<text x="30" y="848" font-size="11" fill="#444">&#183; L (longitud total de cada lindero o frente) no consta en el art&#237;culo: se toma del plano de ordenaci&#243;n o de la ficha del &#225;rea de movimiento. Sin L no hay 30% comprobable.</text>
+<text x="30" y="863" font-size="11" fill="#444">&#183; &#171;En toda su altura&#187; no se verifica en planta: obliga a comprobar el plano de fachada en toda la altura del edificio, no solo el contorno de la planta baja.</text>
+<text x="30" y="878" font-size="11" fill="#444">&#183; Los dos casos exigen ACTUACI&#211;N POR MANZANA COMPLETA: no valen para una parcela que ocupa solo un trozo de manzana. Es la condici&#243;n de aplicaci&#243;n de ambas excepciones.</text>
+<text x="30" y="893" font-size="11" fill="#444">&#183; El art&#237;culo no acota el chafl&#225;n ni el fondo del retranqueo: solo exige forma sim&#233;trica respecto a la bisectriz y no salir del &#225;rea de movimiento.</text>
+</svg>

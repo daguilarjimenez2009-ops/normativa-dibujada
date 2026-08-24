@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="620" viewBox="0 0 1020 620" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1020" height="620" fill="#ffffff"/>
+
+  <text x="30" y="42" font-size="21" font-weight="bold" fill="#1a1a1a">Art. 3.2.4-3 &#183; Separaci&#243;n entre edificios</text>
+  <text x="30" y="66" font-size="13" fill="#555">Cuando la edificaci&#243;n no guarda continuidad f&#237;sica, la separaci&#243;n entre planos de fachada debe cumplir:</text>
+
+  <!-- ================= PANEL A : CASO GENERAL ================= -->
+  <g id="panel-A">
+    <text x="30" y="108" font-size="15" font-weight="bold" fill="#1a1a1a">CASO GENERAL</text>
+    <text x="30" y="128" font-size="13" fill="#333">separaci&#243;n &#8805; H, con un m&#237;nimo de 6 m</text>
+    <line x1="30" y1="470" x2="480" y2="470" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="40" y1="470" x2="30" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="70" y1="470" x2="60" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="100" y1="470" x2="90" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="130" y1="470" x2="120" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="160" y1="470" x2="150" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="190" y1="470" x2="180" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="220" y1="470" x2="210" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="250" y1="470" x2="240" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="280" y1="470" x2="270" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="310" y1="470" x2="300" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="340" y1="470" x2="330" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="370" y1="470" x2="360" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="400" y1="470" x2="390" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="430" y1="470" x2="420" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="460" y1="470" x2="450" y2="480" stroke="#999" stroke-width="1"/>
+    <rect x="60" y="292" width="110" height="178" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+    <rect x="60" y="462" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="60" y="421.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="60" y="381" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="60" y="340.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="60" y="292" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="148" y="432" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="148" y="391.5" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="148" y="351" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="148" y="310.5" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="332" y="292" width="110" height="178" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+    <rect x="332" y="462" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="332" y="421.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="332" y="381" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="332" y="340.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="332" y="292" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="420" y="432" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="420" y="391.5" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="420" y="351" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="420" y="310.5" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <line x1="170" y1="270" x2="170" y2="500" stroke="#b03030" stroke-width="1" stroke-dasharray="5,4"/>
+    <line x1="332" y1="270" x2="332" y2="500" stroke="#b03030" stroke-width="1" stroke-dasharray="5,4"/>
+
+    <!-- cota H : de cara superior forjado PB (462) a cara inferior forjado ultima (300) -->
+    <line x1="40" y1="300" x2="40" y2="462" stroke="#1a6ba8" stroke-width="1.2"/>
+    <path d="M 40 300 l -4 8 l 8 0 z" fill="#1a6ba8"/>
+    <path d="M 40 462 l -4 -8 l 8 0 z" fill="#1a6ba8"/>
+    <line x1="34" y1="300" x2="60" y2="300" stroke="#1a6ba8" stroke-width="0.8"/>
+    <line x1="34" y1="462" x2="60" y2="462" stroke="#1a6ba8" stroke-width="0.8"/>
+    <text x="24" y="381" font-size="15" font-weight="bold" fill="#1a6ba8" transform="rotate(-90 24 381)" text-anchor="middle">H = 12,00</text>
+
+    <line x1="170" y1="500" x2="332" y2="500" stroke="#1a6ba8" stroke-width="1.2"/>
+    <path d="M 170 500 l 8 -4 l 0 8 z" fill="#1a6ba8"/>
+    <path d="M 332 500 l -8 -4 l 0 8 z" fill="#1a6ba8"/>
+    <text x="251" y="520" font-size="15" font-weight="bold" fill="#1a6ba8" text-anchor="middle">12,00 m</text>
+    <text x="251" y="546" font-size="13" fill="#2c7a3f" text-anchor="middle">12,00 &#8805; H (12,00) &#183; CUMPLE</text>
+
+    <!-- puntos de medicion CORREGIDOS -->
+    <circle cx="170" cy="462" r="3.5" fill="#b03030"/>
+    <circle cx="170" cy="300" r="3.5" fill="#b03030"/>
+    <line x1="176" y1="462" x2="196" y2="486" stroke="#b03030" stroke-width="0.8"/>
+    <text x="198" y="490" font-size="10.5" fill="#b03030">cara superior forjado planta baja</text>
+    <text x="182" y="288" font-size="10.5" fill="#b03030">cara inferior forjado &#250;ltima planta</text>
+  </g>
+
+  <!-- ================= PANEL B : CASO REDUCIDO ================= -->
+  <g id="panel-B">
+    <text x="540" y="108" font-size="15" font-weight="bold" fill="#1a1a1a">CASO REDUCIDO</text>
+    <text x="540" y="128" font-size="13" fill="#333">paramento ciego o piezas no habitables &#8594; separaci&#243;n &#8805; H/3, m&#237;nimo 6 m</text>
+    <line x1="540" y1="470" x2="900" y2="470" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="550" y1="470" x2="540" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="580" y1="470" x2="570" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="610" y1="470" x2="600" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="640" y1="470" x2="630" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="670" y1="470" x2="660" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="700" y1="470" x2="690" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="730" y1="470" x2="720" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="760" y1="470" x2="750" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="790" y1="470" x2="780" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="820" y1="470" x2="810" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="850" y1="470" x2="840" y2="480" stroke="#999" stroke-width="1"/>
+    <line x1="880" y1="470" x2="870" y2="480" stroke="#999" stroke-width="1"/>
+    <rect x="560" y="292" width="110" height="178" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+    <rect x="560" y="462" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="560" y="421.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="560" y="381" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="560" y="340.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="560" y="292" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="751" y="292" width="110" height="178" fill="#f2f2f0" stroke="#1a1a1a" stroke-width="1.5"/>
+    <rect x="751" y="462" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="751" y="421.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="751" y="381" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="751" y="340.5" width="110" height="6" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="751" y="292" width="110" height="8" fill="#c8c8c4" stroke="#1a1a1a" stroke-width="0.8"/>
+    <rect x="839" y="432" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="839" y="391.5" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="839" y="351" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="839" y="310.5" width="14" height="20" fill="#fff" stroke="#1a1a1a" stroke-width="1"/>
+    <rect x="664" y="300" width="6" height="162" fill="#d9b44a"/>
+    <text x="676" y="238" font-size="11.5" font-weight="bold" fill="#8a6d10">PARAMENTO CIEGO</text>
+    <text x="676" y="254" font-size="11" fill="#8a6d10">sin IfcWindow ni IfcDoor</text>
+    <line x1="672" y1="244" x2="668" y2="300" stroke="#8a6d10" stroke-width="0.8"/>
+
+    <line x1="670" y1="270" x2="670" y2="500" stroke="#b03030" stroke-width="1" stroke-dasharray="5,4"/>
+    <line x1="751" y1="270" x2="751" y2="500" stroke="#b03030" stroke-width="1" stroke-dasharray="5,4"/>
+
+    <line x1="540" y1="300" x2="540" y2="462" stroke="#1a6ba8" stroke-width="1.2"/>
+    <path d="M 540 300 l -4 8 l 8 0 z" fill="#1a6ba8"/>
+    <path d="M 540 462 l -4 -8 l 8 0 z" fill="#1a6ba8"/>
+    <line x1="534" y1="300" x2="560" y2="300" stroke="#1a6ba8" stroke-width="0.8"/>
+    <line x1="534" y1="462" x2="560" y2="462" stroke="#1a6ba8" stroke-width="0.8"/>
+    <text x="524" y="381" font-size="15" font-weight="bold" fill="#1a6ba8" transform="rotate(-90 524 381)" text-anchor="middle">H = 12,00</text>
+
+    <line x1="670" y1="500" x2="751" y2="500" stroke="#1a6ba8" stroke-width="1.2"/>
+    <path d="M 670 500 l 8 -4 l 0 8 z" fill="#1a6ba8"/>
+    <path d="M 751 500 l -8 -4 l 0 8 z" fill="#1a6ba8"/>
+    <text x="710" y="520" font-size="15" font-weight="bold" fill="#1a6ba8" text-anchor="middle">6,00 m</text>
+    <text x="710" y="546" font-size="13" fill="#2c7a3f" text-anchor="middle">H/3 = 4,00 &lt; 6,00 &#8594; rige el m&#237;nimo &#183; CUMPLE</text>
+  </g>
+
+  <line x1="30" y1="566" x2="990" y2="566" stroke="#d0d0cc" stroke-width="1"/>
+  <text x="30" y="586" font-size="12" font-weight="bold" fill="#b03030">REQUIERE CRITERIO T&#201;CNICO</text>
+  <text x="30" y="603" font-size="11.5" fill="#444">&#171;Pieza no habitable&#187; es una clasificaci&#243;n normativa (art. 7.3.4): no existe como propiedad en IFC. Hay que convenirla en un Pset propio para que la regla sea verificable.</text>
+</svg>
